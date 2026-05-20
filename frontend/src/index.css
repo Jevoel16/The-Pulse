@@ -7,7 +7,7 @@
 :root {
   font-family: 'Space Grotesk', sans-serif;
   color: #e2e8f0;
-  background: #020617;
+  background: #f8fafc;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -23,6 +23,15 @@ body,
 body {
   margin: 0;
   min-width: 320px;
+  background:
+    linear-gradient(rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+    #f8fafc;
+  background-size: 42px 42px;
+  transition: background-color 300ms ease, color 300ms ease;
+}
+
+.dark body {
   background:
     linear-gradient(rgba(148, 163, 184, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(148, 163, 184, 0.05) 1px, transparent 1px),

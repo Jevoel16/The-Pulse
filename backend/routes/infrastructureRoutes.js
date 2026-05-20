@@ -4,6 +4,8 @@ const controller = require('../controllers/infrastructureController');
 
 router.get('/graph', controller.getGraph);
 router.post('/stress-test', controller.stressTest);
+router.post('/simulate', controller.simulateMaintenance);
+router.post('/reset', controller.resetInfrastructure);
 router.post('/', controller.createAsset);
 router.put('/:id', controller.updateAsset);
 router.delete('/:id', controller.deleteAsset);
