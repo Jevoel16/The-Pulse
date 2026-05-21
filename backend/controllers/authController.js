@@ -34,7 +34,7 @@ const qrLogin = async (req, res) => {
     if (pendingApproval) {
       return res.status(403).json({
         authenticated: false,
-        message: 'Your engineer account is pending approval by a CDRRMO Admin.'
+        message: 'Your engineer account is pending approval by a COD Admin.'
       });
     }
 
@@ -87,7 +87,7 @@ const passwordLogin = async (req, res) => {
     if (pendingApproval) {
       return res.status(403).json({
         authenticated: false,
-        message: 'Your engineer account is pending approval by a CDRRMO Admin.'
+        message: 'Your engineer account is pending approval by a COD Admin.'
       });
     }
 

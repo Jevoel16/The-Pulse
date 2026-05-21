@@ -184,7 +184,7 @@ export default function RegisterEngineer({ onRegistrationSuccess }) {
               value={formData.email}
               onChange={handleInputChange}
               className="w-full rounded-xl border border-slate-300 bg-slate-100 px-4 py-3 text-slate-900 outline-none transition-colors duration-300 focus:bg-white focus:ring-2 focus:ring-blue-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 dark:focus:bg-slate-800"
-              placeholder="john@iligan.gov"
+              placeholder="john@pulse.gov.ph"
               required
             />
           </div>
